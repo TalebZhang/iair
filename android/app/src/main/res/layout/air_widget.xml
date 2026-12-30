@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFFFFF">
+    <LinearLayout android:id="@+id/top" android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:orientation="vertical" android:padding="12dp">
+        <TextView android:id="@+id/city" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="iAir" android:textColor="#222222" android:textSize="14sp" />
+        <TextView android:id="@+id/aqi" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#222222" android:textSize="32sp" android:textStyle="bold" />
+        <TextView android:id="@+id/label" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#222222" />
+        <TextView android:id="@+id/pm25" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#222222" />
+    </LinearLayout>
+    <TextView android:id="@+id/weather" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="10dp" android:textColor="#222222" />
+</LinearLayout>

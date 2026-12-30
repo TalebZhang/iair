@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">iAir</string>
+    <string name="title_activity_main">iAir</string>
+    <string name="package_name">com.zhenz.iair</string>
+    <string name="custom_url_scheme">com.zhenz.iair</string>
+</resources>

@@ -1,0 +1,9 @@
+{
+  "appId": "com.zhenz.iair",
+  "appName": "iAir",
+  "webDir": "www",
+ "server": {
+  "url": "http://10.0.2.2:3000",
+  "cleartext": true
+}
+}
